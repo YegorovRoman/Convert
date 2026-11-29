@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Открытка ко Дню матери</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container" aria-label="Поздравительная открытка ко Дню матери">
+        <div class="scene" id="scene">
+            <!-- Декоративный фон -->
+            <div class="bg-decor bg-decor-1"></div>
+            <div class="bg-decor bg-decor-2"></div>
+            <div class="bg-decor bg-decor-3"></div>
+            <div class="bg-decor bg-decor-4"></div>
+
+            <!-- Конверт -->
+            <div class="envelope" id="envelope" role="button" tabindex="0" aria-pressed="false">
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-line"></div>
+                <div class="wax-seal" id="waxSeal">
+                    <div class="seal-heart"></div>
+                </div>
+                <div class="envelope-text">Для самой лучшей мамы</div>
+                <div class="envelope-caption">Нажми, чтобы открыть</div>
+            </div>
+
+            <!-- Письмо -->
+            <div class="letter" id="letter">
+                <div class="letter-paper">
+                    <button class="letter-close" id="letterClose" aria-label="Закрыть письмо"></button>
+                    <h1 class="letter-title">Дорогая мамочка!</h1>
+                    <div class="flower-decoration"></div>
+                    <div class="letter-text" id="letterText"></div>
+                    <div class="type-cursor" id="cursor"></div>
+                    <div class="signature">
+                        С любовью, твой сын
+                        <span class="signature-heart"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Контейнеры для анимации лепестков и сердечек -->
+            <div class="petals-container" id="petals"></div>
+            <div class="hearts-container" id="hearts"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
